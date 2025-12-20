@@ -1,0 +1,37 @@
+{
+  "appTitle": "Madhu Day Date Time",
+  "default": {
+    "latitude": 40.7128,
+    "longitude": -74.0060,
+    "countryCode": "US",
+    "timezone": "America/New_York"
+  },
+  "news": {
+    "source": "reddit",
+    "reddit_subreddit": "news",
+    "max_items": 10
+  },
+  "weather": {
+    "provider": "open-meteo",
+    "units": "metric"
+  },
+  "calendar": {
+    "holidays_provider": "nager.date",
+    "countryCode": "US"
+  },
+  "space": {
+    "show_iss": true
+  },
+  "ui": {
+    "tabsOrder": [
+      "News",
+      "World Clock",
+      "Time Zones",
+      "Calendar",
+      "Weather",
+      "Sun, Moon & Space",
+      "Timers",
+      "Calculators"
+    ]
+  }
+}

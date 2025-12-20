@@ -1,0 +1,24 @@
+:root{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --accent:#0366d6;
+  --muted:#6a737d;
+  --radius:8px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0b1220;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);display:flex;justify-content:center;padding:24px}
+.app-root{width:100%;max-width:1100px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+header h1{margin:0;font-size:20px}
+.tab-btn{background:transparent;border:1px solid rgba(11,18,32,0.06);padding:8px 12px;border-radius:6px;cursor:pointer;font-weight:600}
+.tab-btn.active{background:var(--accent);color:white;border-color:var(--accent)}
+.card{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:0 1px 2px rgba(15,23,42,0.04);margin-bottom:12px}
+.tab-container{min-height:320px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.item-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.control-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.input, select, button {padding:8px;border-radius:6px;border:1px solid rgba(2,6,23,0.06);background:white}
+.small{font-size:13px}
+footer{color:var(--muted);margin-top:18px;text-align:center}
